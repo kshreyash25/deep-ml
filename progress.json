@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:19:58.234Z",
+  "generated_at": "2026-12-02T19:30:24.508Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -85,6 +85,19 @@
       "path": "math/0005-gradient-descent-updates",
       "first_solved_at": "2026-12-02T19:19:47.412Z",
       "last_pushed_at": "2026-12-02T19:19:47.412Z"
+    },
+    "problem:184": {
+      "kind": "problem",
+      "id": "184",
+      "title": "Empirical Probability Mass Function (PMF)",
+      "difficulty": "easy",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/184",
+      "path": "problems/0184-empirical-probability-mass-function-pmf",
+      "first_solved_at": "2026-12-02T19:30:11.087Z",
+      "last_pushed_at": "2026-12-02T19:30:11.087Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
