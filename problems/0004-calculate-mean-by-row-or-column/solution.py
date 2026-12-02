@@ -1,8 +1,8 @@
-import numpy
+import numpy as np
 def calculate_matrix_mean(matrix: list[list[float]], mode: str) -> list[float]:
-    if(mode=='row'):
-        a=numpy.array(matrix)
-        return numpy.mean(a,axis=1)
+    a=np.array(matrix)
+    if(mode=="column"):
+        means=(np.mean(a,axis=0))
     else:
-        a=numpy.array(matrix)
-        return numpy.mean(a,axis=0)
+        means=(np.mean(a,axis=1))
+    return means
