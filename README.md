@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**21** solved · 10 problems · 0 labs · 9 math · 2 intuition
+**22** solved · 11 problems · 0 labs · 9 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -20,6 +20,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Empirical Probability Mass Function (PMF)](https://www.deep-ml.com/problems/184) | easy | 2026-12-02 | [solution](problems/0184-empirical-probability-mass-function-pmf) |
 | [Implement Orthogonal Projection of a Vector onto a Line](https://www.deep-ml.com/problems/66) | easy | 2026-12-03 | [solution](problems/0066-implement-orthogonal-projection-of-a-vector-onto-a-line) |
 | [Matrix Determinant & Trace](https://www.deep-ml.com/problems/195) | easy | 2026-12-03 | [solution](problems/0195-matrix-determinant-trace) |
+| [Calculate Correlation Matrix](https://www.deep-ml.com/problems/37) | medium | 2026-12-03 | [solution](problems/0037-calculate-correlation-matrix) |
 | [Matrix Rank](https://www.deep-ml.com/problems/329) | medium | 2026-12-03 | [solution](problems/0329-matrix-rank) |
 | [Determinant of a 4x4 Matrix using Laplace's Expansion (hard)](https://www.deep-ml.com/problems/13) | hard | 2026-12-03 | [solution](problems/0013-determinant-of-a-4x4-matrix-using-laplace-s-expansion-hard) |
 

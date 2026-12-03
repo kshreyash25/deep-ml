@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:40:17.099Z",
+  "generated_at": "2026-12-03T17:06:33.029Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -255,6 +255,19 @@
       "last_pushed_at": "2026-12-03T16:40:03.506Z",
       "language": "python",
       "lines": 11
+    },
+    "problem:37": {
+      "kind": "problem",
+      "id": "37",
+      "title": "Calculate Correlation Matrix",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/37",
+      "path": "problems/0037-calculate-correlation-matrix",
+      "first_solved_at": "2026-12-03T17:06:19.575Z",
+      "last_pushed_at": "2026-12-03T17:06:19.575Z",
+      "language": "python",
+      "lines": 30
     }
   }
 }
