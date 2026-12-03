@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:22:29.885Z",
+  "generated_at": "2026-12-03T17:38:46.907Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -279,6 +279,17 @@
       "path": "math/0002-multivariate-calculus",
       "first_solved_at": "2026-12-03T17:22:15.981Z",
       "last_pushed_at": "2026-12-03T17:22:15.981Z"
+    },
+    "math:20": {
+      "kind": "math",
+      "id": "20",
+      "title": "Bayes' Theorem",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/20",
+      "path": "math/0020-bayes-theorem",
+      "first_solved_at": "2026-12-03T17:38:32.849Z",
+      "last_pushed_at": "2026-12-03T17:38:32.849Z"
     }
   }
 }
