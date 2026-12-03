@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T20:52:24.550Z",
+  "generated_at": "2026-12-03T11:47:11.709Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -166,6 +166,19 @@
       "path": "math/0034-least-squares-and-the-normal-equations",
       "first_solved_at": "2026-12-02T20:52:13.660Z",
       "last_pushed_at": "2026-12-02T20:52:13.660Z"
+    },
+    "problem:13": {
+      "kind": "problem",
+      "id": "13",
+      "title": "Determinant of a 4x4 Matrix using Laplace's Expansion (hard)",
+      "difficulty": "hard",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/13",
+      "path": "problems/0013-determinant-of-a-4x4-matrix-using-laplace-s-expansion-hard",
+      "first_solved_at": "2026-12-03T11:46:58.781Z",
+      "last_pushed_at": "2026-12-03T11:46:58.781Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
