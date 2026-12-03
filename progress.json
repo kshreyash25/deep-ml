@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:38:46.907Z",
+  "generated_at": "2026-12-03T18:11:58.944Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -290,6 +290,17 @@
       "path": "math/0020-bayes-theorem",
       "first_solved_at": "2026-12-03T17:38:32.849Z",
       "last_pushed_at": "2026-12-03T17:38:32.849Z"
+    },
+    "math:22": {
+      "kind": "math",
+      "id": "22",
+      "title": "Common Distributions II: Normal, Poisson, Exponential",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/22",
+      "path": "math/0022-common-distributions-ii-normal-poisson-exponential",
+      "first_solved_at": "2026-12-03T18:11:45.385Z",
+      "last_pushed_at": "2026-12-03T18:11:45.385Z"
     }
   }
 }
