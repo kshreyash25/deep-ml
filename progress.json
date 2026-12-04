@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:26:11.035Z",
+  "generated_at": "2026-12-04T15:52:13.766Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -456,6 +456,17 @@
       "path": "math/0025-kl-divergence",
       "first_solved_at": "2026-12-04T13:26:08.296Z",
       "last_pushed_at": "2026-12-04T13:26:08.296Z"
+    },
+    "math:3": {
+      "kind": "math",
+      "id": "3",
+      "title": "Neural Network Derivatives",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/3",
+      "path": "math/0003-neural-network-derivatives",
+      "first_solved_at": "2026-12-04T15:52:11.175Z",
+      "last_pushed_at": "2026-12-04T15:52:11.175Z"
     }
   }
 }
