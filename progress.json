@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:23:16.396Z",
+  "generated_at": "2026-12-04T09:27:07.146Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -373,6 +373,17 @@
       "path": "math/0006-optimization-convexity-and-critical-points",
       "first_solved_at": "2026-12-04T09:23:14.149Z",
       "last_pushed_at": "2026-12-04T09:23:14.149Z"
+    },
+    "math:16": {
+      "kind": "math",
+      "id": "16",
+      "title": "Eigendecomposition and SVD",
+      "difficulty": "hard",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/16",
+      "path": "math/0016-eigendecomposition-and-svd",
+      "first_solved_at": "2026-12-04T09:27:04.361Z",
+      "last_pushed_at": "2026-12-04T09:27:04.361Z"
     }
   }
 }
