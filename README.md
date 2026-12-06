@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**57** solved · 34 problems · 0 labs · 21 math · 2 intuition
+**58** solved · 35 problems · 0 labs · 21 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -44,6 +44,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Matrix Rank](https://www.deep-ml.com/problems/329) | medium | 2026-12-03 | [solution](problems/0329-matrix-rank) |
 | [Normal Distribution PDF Calculator](https://www.deep-ml.com/problems/80) | medium | 2026-12-03 | [solution](problems/0080-normal-distribution-pdf-calculator) |
 | [Numerically Stable Softmax](https://www.deep-ml.com/problems/1227) | medium | 2026-12-06 | [solution](problems/1227-numerically-stable-softmax) |
+| [Two-Layer MLP Forward Pass](https://www.deep-ml.com/problems/1225) | medium | 2026-12-06 | [solution](problems/1225-two-layer-mlp-forward-pass) |
 | [Determinant of a 4x4 Matrix using Laplace's Expansion (hard)](https://www.deep-ml.com/problems/13) | hard | 2026-12-03 | [solution](problems/0013-determinant-of-a-4x4-matrix-using-laplace-s-expansion-hard) |
 | [QR Decomposition](https://www.deep-ml.com/problems/201) | hard | 2026-12-04 | [solution](problems/0201-qr-decomposition) |
 
