@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**46** solved · 23 problems · 0 labs · 21 math · 2 intuition
+**47** solved · 24 problems · 0 labs · 21 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -30,6 +30,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Calculate Correlation Matrix](https://www.deep-ml.com/problems/37) | medium | 2026-12-03 | [solution](problems/0037-calculate-correlation-matrix) |
 | [Check if Matrix is Positive Definite](https://www.deep-ml.com/problems/332) | medium | 2026-12-04 | [solution](problems/0332-check-if-matrix-is-positive-definite) |
 | [Conditional Probability from Joint Distribution](https://www.deep-ml.com/problems/180) | medium | 2026-12-03 | [solution](problems/0180-conditional-probability-from-joint-distribution) |
+| [Derivative of Softmax](https://www.deep-ml.com/problems/219) | medium | 2026-12-06 | [solution](problems/0219-derivative-of-softmax) |
 | [LU Decomposition of a Square Matrix](https://www.deep-ml.com/problems/333) | medium | 2026-12-04 | [solution](problems/0333-lu-decomposition-of-a-square-matrix) |
 | [Matrix Rank](https://www.deep-ml.com/problems/329) | medium | 2026-12-03 | [solution](problems/0329-matrix-rank) |
 | [Normal Distribution PDF Calculator](https://www.deep-ml.com/problems/80) | medium | 2026-12-03 | [solution](problems/0080-normal-distribution-pdf-calculator) |
