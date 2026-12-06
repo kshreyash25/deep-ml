@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:05:40.717Z",
+  "generated_at": "2026-12-06T16:42:41.507Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -478,6 +478,19 @@
       "path": "math/0004-backpropagation-and-the-chain-rule",
       "first_solved_at": "2026-12-04T16:05:37.653Z",
       "last_pushed_at": "2026-12-04T16:05:37.653Z"
+    },
+    "problem:42": {
+      "kind": "problem",
+      "id": "42",
+      "title": "Implement ReLU Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/42",
+      "path": "problems/0042-implement-relu-activation-function",
+      "first_solved_at": "2026-12-06T16:42:33.150Z",
+      "last_pushed_at": "2026-12-06T16:42:33.150Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
