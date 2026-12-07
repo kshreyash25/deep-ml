@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:40:47.456Z",
+  "generated_at": "2026-12-07T19:47:51.009Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -814,6 +814,19 @@
       "path": "problems/0146-momentum-optimizer",
       "first_solved_at": "2026-12-07T19:40:45.772Z",
       "last_pushed_at": "2026-12-07T19:40:45.772Z",
+      "language": "python",
+      "lines": 21
+    },
+    "problem:150": {
+      "kind": "problem",
+      "id": "150",
+      "title": "Nesterov Accelerated Gradient Optimizer",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/150",
+      "path": "problems/0150-nesterov-accelerated-gradient-optimizer",
+      "first_solved_at": "2026-12-07T19:47:49.081Z",
+      "last_pushed_at": "2026-12-07T19:47:49.081Z",
       "language": "python",
       "lines": 21
     }
