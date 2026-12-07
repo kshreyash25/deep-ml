@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:47:51.009Z",
+  "generated_at": "2026-12-07T19:59:22.821Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -829,6 +829,19 @@
       "last_pushed_at": "2026-12-07T19:47:49.081Z",
       "language": "python",
       "lines": 21
+    },
+    "problem:200": {
+      "kind": "problem",
+      "id": "200",
+      "title": "Implement RMSProp Optimizer",
+      "difficulty": "medium",
+      "category": "Optimization",
+      "url": "https://www.deep-ml.com/problems/200",
+      "path": "problems/0200-implement-rmsprop-optimizer",
+      "first_solved_at": "2026-12-07T19:59:21.108Z",
+      "last_pushed_at": "2026-12-07T19:59:21.108Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
