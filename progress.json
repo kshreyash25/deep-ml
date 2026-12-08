@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:00:32.541Z",
+  "generated_at": "2026-12-08T16:03:54.356Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -972,6 +972,19 @@
       "last_pushed_at": "2026-12-08T13:00:29.309Z",
       "language": "python",
       "lines": 26
+    },
+    "problem:899": {
+      "kind": "problem",
+      "id": "899",
+      "title": "Build a Dataset and Use It with a DataLoader",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/899",
+      "path": "problems/0899-build-a-dataset-and-use-it-with-a-dataloader",
+      "first_solved_at": "2026-12-08T16:03:53.363Z",
+      "last_pushed_at": "2026-12-08T16:03:53.363Z",
+      "language": "python",
+      "lines": 21
     }
   }
 }
