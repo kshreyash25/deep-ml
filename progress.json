@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:44:21.939Z",
+  "generated_at": "2026-12-10T06:35:49.483Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -1024,6 +1024,19 @@
       "last_pushed_at": "2026-12-09T14:44:20.803Z",
       "language": "python",
       "lines": 21
+    },
+    "problem:126": {
+      "kind": "problem",
+      "id": "126",
+      "title": "Implement Group Normalization",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/126",
+      "path": "problems/0126-implement-group-normalization",
+      "first_solved_at": "2026-12-10T06:35:45.728Z",
+      "last_pushed_at": "2026-12-10T06:35:45.728Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
