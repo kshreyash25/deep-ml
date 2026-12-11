@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:24:46.917Z",
+  "generated_at": "2026-12-11T08:26:25.317Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -1089,6 +1089,19 @@
       "last_pushed_at": "2026-12-11T07:24:41.591Z",
       "language": "python",
       "lines": 19
+    },
+    "problem:94": {
+      "kind": "problem",
+      "id": "94",
+      "title": "Implement Multi-Head Attention",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/94",
+      "path": "problems/0094-implement-multi-head-attention",
+      "first_solved_at": "2026-12-11T08:26:19.842Z",
+      "last_pushed_at": "2026-12-11T08:26:19.842Z",
+      "language": "python",
+      "lines": 53
     }
   }
 }
